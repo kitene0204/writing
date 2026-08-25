@@ -1,0 +1,7 @@
+{
+  "name": "AI 글쓰기 피드백 & 성장 포트폴리오",
+  "description": "학생들이 부담 없이 Gemini AI에게 실시간 작문 피드백을 받고 성장을 누적하는 포트폴리오 웹앱 및 Google Apps Script(GAS) 연동 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
